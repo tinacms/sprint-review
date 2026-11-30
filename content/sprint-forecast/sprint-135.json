@@ -142,6 +142,24 @@
           "bold": false
         },
         {
+          "title": "✨ Editorial Workflow - Branch Switcher Screen",
+          "url": "https://github.com/tinacms/tinacms/issues/6894",
+          "assignees": "",
+          "estimate": 8,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "✨ Editorial Workflow - State Transitioning",
+          "url": "https://github.com/tinacms/tinacms/issues/6896",
+          "assignees": "",
+          "estimate": 8,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
           "title": "Social media - Monitor Tina socials - Sprint 135",
           "url": "",
           "assignees": "",
