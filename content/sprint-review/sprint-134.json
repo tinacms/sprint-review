@@ -563,7 +563,9 @@
     },
     {
       "heading": "R&D",
-      "entries": [],
+      "entries": [
+        "v4 - Josh"
+      ],
       "placeholder": "Added at the review",
       "_template": "list"
     },
@@ -578,21 +580,21 @@
       "items": [
         {
           "person": "Josh (10x)",
-          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.2)\n",
-          "limits": "",
-          "utilizationToday": ""
+          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Fable 5.2)\n\nDeepSeek v4.1 Flash\n",
+          "limits": "97% used",
+          "utilizationToday": "52% used (Thu reset)"
         },
         {
           "person": "Brook (Plus)",
           "tools": "Codex (GPT-6.1 Terra)\n",
-          "limits": "",
-          "utilizationToday": ""
+          "limits": "85% used",
+          "utilizationToday": "21% used (Wed reset)"
         },
         {
           "person": "Alex (10x)",
           "tools": "Claude Code (Opus 5.5)\n",
-          "limits": "",
-          "utilizationToday": ""
+          "limits": "N/A",
+          "utilizationToday": "N/A"
         },
         {
           "person": "Harley (5x)",
