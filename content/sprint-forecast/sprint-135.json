@@ -16,7 +16,7 @@
     {
       "status": "suggested",
       "title": "🖥️ TinaCloud CLI",
-      "text": "Release the CLI & YouTube video"
+      "text": "Release the YouTube video"
     }
   ],
   "scopeNote": "The Team will do its best to deliver this set of features (Scope), to a defined quality standard (Definition of Done) by the end of the sprint. Ideally, the team will deliver what they forecast, or even a bit more, but this can't be guaranteed.",
@@ -24,15 +24,6 @@
     {
       "heading": "Forecast Backlog",
       "items": [
-        {
-          "title": "TinaCloud CLI - Release CLI",
-          "url": "https://github.com/tinacms/tinacloud-cli/issues/81",
-          "assignees": "harley-j, brookjeynes-ssw",
-          "estimate": 4,
-          "status": "inProgress",
-          "origin": "carryOver",
-          "bold": true
-        },
         {
           "title": "✨ Plugin System - Content - TinaCloud indexes v4 projects",
           "url": "https://github.com/tinacms/tinacms/issues/7854",
@@ -82,15 +73,6 @@
           "title": "🔐 Identity service secret handling - encrypt GitHost secrets and webhook headers at rest",
           "url": "https://github.com/tinacms/tinacloud/issues/3583",
           "assignees": "kulesy",
-          "estimate": 8,
-          "status": "inProgress",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "📊 Cutover | Monitoring and support for the WorkOS cutover",
-          "url": "https://github.com/tinacms/tinacloud/issues/4470",
-          "assignees": "brookjeynes-ssw",
           "estimate": 8,
           "status": "inProgress",
           "origin": "carryOver",
