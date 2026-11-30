@@ -15,8 +15,8 @@
   "goals": [
     {
       "status": "suggested",
-      "title": "🖥️ TinaCloud CLI",
-      "text": "Release the YouTube video"
+      "title": "v4 TinaCMS",
+      "text": "Get Editorial Workflow sub-epic complete"
     }
   ],
   "scopeNote": "The Team will do its best to deliver this set of features (Scope), to a defined quality standard (Definition of Done) by the end of the sprint. Ideally, the team will deliver what they forecast, or even a bit more, but this can't be guaranteed.",
