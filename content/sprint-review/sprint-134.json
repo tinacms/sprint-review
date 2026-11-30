@@ -43,6 +43,15 @@
       "heading": "1. Sprint Backlog",
       "items": [
         {
+          "title": "TinaCloud CLI - Release CLI",
+          "url": "https://github.com/tinacms/tinacloud-cli/issues/81",
+          "assignees": "harley-j, brookjeynes-ssw",
+          "estimate": 4,
+          "status": "done",
+          "bonus": false,
+          "bold": true
+        },
+        {
           "title": "🐛 Bug - SSO migration does not correctly merge plus email aliases",
           "url": "https://github.com/tinacms/tinacloud/issues/4640",
           "assignees": "brookjeynes-ssw",
@@ -140,15 +149,6 @@
           "status": "done",
           "bonus": true,
           "bold": false
-        },
-        {
-          "title": "TinaCloud CLI - Release CLI",
-          "url": "https://github.com/tinacms/tinacloud-cli/issues/81",
-          "assignees": "harley-j, brookjeynes-ssw",
-          "estimate": 4,
-          "status": "done",
-          "bonus": false,
-          "bold": true
         },
         {
           "title": "feat(cli): add --period presets to leaderboard commands",
