@@ -192,8 +192,8 @@
     },
     {
       "heading": "AI Stats - Copilot",
-      "body": "",
-      "placeholder": "Added at the review",
+      "body": "![](/uploads/sprint-135/ai-forecast.png)**Figure: ✅ Copilot was correct with the main item to complete next sprint**\n",
+      "placeholder": "",
       "items": [],
       "_template": "figures"
     },
