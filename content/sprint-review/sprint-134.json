@@ -580,7 +580,7 @@
       "items": [
         {
           "person": "Josh (10x)",
-          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Fable 5.2)\n\nDeepSeek v4.1 Flash\n",
+          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Fable 5.2)\n\nDeepSeek v4.1 Flash \n",
           "limits": "97% used",
           "utilizationToday": "52% used (Thu reset)"
         },
@@ -599,8 +599,8 @@
         {
           "person": "Harley (5x)",
           "tools": "Claude Code (Opus 5.5 & Sonnet 5.5)\n",
-          "limits": "",
-          "utilizationToday": ""
+          "limits": "20% used",
+          "utilizationToday": "1% used (Thu reset)"
         }
       ],
       "_template": "teamAiTools"
