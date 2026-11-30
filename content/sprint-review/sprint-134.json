@@ -13,9 +13,9 @@
   },
   "goals": [
     {
-      "status": "missed",
+      "status": "done",
       "title": "🖥️ TinaCloud CLI",
-      "text": "The CLI is released (tinacloud-cli#81), but the YouTube video (tinacms#8100) is still in progress."
+      "text": "The CLI is released (tinacloud-cli#81), blog post is live, and so is the YouTube video!"
     }
   ],
   "sections": [
