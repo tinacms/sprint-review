@@ -615,7 +615,7 @@
     }
   ],
   "retro": {
-    "wentWell": "Brook, Josh - on top of support, community response was positive to receivign help \n",
+    "wentWell": "Brook, Josh - on top of support, community response was positive to receivign help \n\nJosh - 2 Epics closed in 2 sprints; CLI and WorkOS\n",
     "didntGoWell": "",
     "improvements": "PR reviews are getting faster 🚀 However finding some AI slop getting through; need to put more importance on self-reviewals of spec's and implementation decisions \n"
   }
