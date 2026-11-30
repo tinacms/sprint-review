@@ -52,6 +52,33 @@
           "bold": true
         },
         {
+          "title": "📊 Cutover | Monitoring and support for the WorkOS cutover",
+          "url": "https://github.com/tinacms/tinacloud/issues/4470",
+          "assignees": "brookjeynes-ssw",
+          "estimate": 8,
+          "status": "done",
+          "bonus": false,
+          "bold": true
+        },
+        {
+          "title": "UI | Using the admin on a tablet or a phone",
+          "url": "https://github.com/tinacms/tinacms/issues/8047",
+          "assignees": "joshbermanssw",
+          "estimate": 2,
+          "status": "done",
+          "bonus": true,
+          "bold": true
+        },
+        {
+          "title": "✨ Tokens - Hide token values and display creation dates",
+          "url": "https://github.com/tinacms/tinacloud/issues/4727",
+          "assignees": "joshbermanssw",
+          "estimate": 2,
+          "status": "done",
+          "bonus": true,
+          "bold": true
+        },
+        {
           "title": "🐛 Bug - SSO migration does not correctly merge plus email aliases",
           "url": "https://github.com/tinacms/tinacloud/issues/4640",
           "assignees": "brookjeynes-ssw",
@@ -73,15 +100,6 @@
           "title": "🔒 Assets | Presigned upload URL does not sign the content type",
           "url": "https://github.com/tinacms/tinacloud/issues/4360",
           "assignees": "harley-j",
-          "estimate": 8,
-          "status": "done",
-          "bonus": false,
-          "bold": false
-        },
-        {
-          "title": "📊 Cutover | Monitoring and support for the WorkOS cutover",
-          "url": "https://github.com/tinacms/tinacloud/issues/4470",
-          "assignees": "brookjeynes-ssw",
           "estimate": 8,
           "status": "done",
           "bonus": false,
@@ -169,15 +187,6 @@
           "bold": false
         },
         {
-          "title": "✨ Tokens - Hide token values and display creation dates",
-          "url": "https://github.com/tinacms/tinacloud/issues/4727",
-          "assignees": "joshbermanssw",
-          "estimate": 2,
-          "status": "done",
-          "bonus": true,
-          "bold": false
-        },
-        {
           "title": "Wire up Cloudflare and Vercel Deploy stats to Posthog",
           "url": "https://github.com/tinacms/tinacloud/issues/4721",
           "assignees": "joshbermanssw",
@@ -189,15 +198,6 @@
         {
           "title": "tinacms dev fails when the project path contains a space (CLI 4.0.5)",
           "url": "https://github.com/tinacms/tinacms/issues/8102",
-          "assignees": "joshbermanssw",
-          "estimate": 2,
-          "status": "done",
-          "bonus": true,
-          "bold": false
-        },
-        {
-          "title": "UI | Using the admin on a tablet or a phone",
-          "url": "https://github.com/tinacms/tinacms/issues/8047",
           "assignees": "joshbermanssw",
           "estimate": 2,
           "status": "done",
