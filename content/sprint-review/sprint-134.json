@@ -412,13 +412,13 @@
     },
     {
       "heading": "4. Application Health",
-      "body": "![](/uploads/sprint-134/health-134.png)\n\nApplication Health Dashboard Overview over the last week. Identity API HTTP 5xx rose from 267 to 796. Content API HTTP 5xx fell from 1,820 to 357 - [TinaCloud CloudWatch Dashboard](https://us-east-1.console.aws.amazon.com/cloudwatch/home?region=us-east-1#dashboards/dashboard/tinacloud-overview)\n",
+      "body": "![](/uploads/sprint-134/health-134-2.png)\n\nApplication Health Dashboard Overview over the last week. 🔑 Identity API HTTP 5xx rose from 267 to 796. 🖼️ Content API HTTP 5xx fell from 1,820 to 380 - [TinaCloud CloudWatch Dashboard](https://us-east-1.console.aws.amazon.com/cloudwatch/home?region=us-east-1#dashboards/dashboard/tinacloud-overview)\n",
       "placeholder": "",
       "_template": "figures"
     },
     {
       "heading": "5. TinaCloud PostHog Metrics",
-      "body": "![](/uploads/sprint-134/commits-134.png)\n\nTotal Commits processed by TinaCloud over the last 6 months, total commits (aka spits) over the last month was 37,073 (down 7.1% on the previous period) - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n\n![](/uploads/sprint-134/onboarding-134.png)\n\nUser onboarding over the last 7 days - 327 accounts were created, 45% (147) went on to create a project and 17% (56) committed. Of 129 invited collaborators, 51% (66) were added and 21% (27) committed - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n\n![](/uploads/sprint-134/projects-134.png)\n\nOrganisation and project creation over the last 7 days - 327 new organisations, down from 411 last Sprint - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n",
+      "body": "![](/uploads/sprint-134/commits-134-2.png)\n\nTotal Commits processed by TinaCloud over the last 6 months, total commits (aka spits) over the last month was 37,073 (down 7.1% on the previous period) - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n\n![](/uploads/sprint-134/onboarding-134.png)\n\nUser onboarding over the last 7 days - 327 accounts were created, 45% (147) went on to create a project and 17% (56) committed.\\\nOf 129 invited collaborators, 51% (66) were added and 21% (27) committed - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n\n![](/uploads/sprint-134/projects-134.png)\n\nOrganisation and project creation over the last 7 days - 327 new organisations, down from 411 last Sprint - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n",
       "placeholder": "",
       "_template": "figures"
     },
@@ -463,7 +463,7 @@
           "current": 9
         }
       ],
-      "body": "![](/uploads/sprint-134/create-tina-app-134.png)\n\nCompleted create-tina-app runs by starter template over the last 30 days, excluding our own CI runs - tina-astro-starter 102, tina-nextjs-starter 33, basic 6, tina-docs 6, tina-hugo-starter 1 and tinasaurus 1 - [PostHog](https://us.posthog.com/project/237683/insights/new#q=%7B%22kind%22%3A%22InsightVizNode%22%2C%22source%22%3A%7B%22kind%22%3A%22TrendsQuery%22%2C%22series%22%3A%5B%7B%22kind%22%3A%22EventsNode%22%2C%22event%22%3A%22create-tina-app-finished%22%2C%22name%22%3A%22create-tina-app-finished%22%2C%22math%22%3A%22total%22%7D%5D%2C%22dateRange%22%3A%7B%22date_from%22%3A%22-30d%22%7D%2C%22interval%22%3A%22day%22%2C%22properties%22%3A%7B%22type%22%3A%22AND%22%2C%22values%22%3A%5B%7B%22type%22%3A%22AND%22%2C%22values%22%3A%5B%7B%22key%22%3A%22app-name%22%2C%22operator%22%3A%22is_not%22%2C%22type%22%3A%22event%22%2C%22value%22%3A%5B%22template-repo%22%5D%7D%5D%7D%5D%7D%2C%22breakdownFilter%22%3A%7B%22breakdowns%22%3A%5B%7B%22property%22%3A%22template%22%2C%22type%22%3A%22event%22%7D%5D%7D%2C%22trendsFilter%22%3A%7B%22display%22%3A%22ActionsBarValue%22%2C%22showValuesOnSeries%22%3Atrue%2C%22showLegend%22%3Afalse%7D%7D%7D)\n",
+      "body": "![](/uploads/sprint-134/create-tina-app-134-2.png)\n\nCompleted create-tina-app runs by starter template over the last 30 days, excluding our own CI runs - tina-astro-starter 102, tina-nextjs-starter 33, basic 6, tina-docs 6, tina-hugo-starter 1 and tinasaurus 1 - [PostHog](https://us.posthog.com/project/237683/insights/new#q=%7B%22kind%22%3A%22InsightVizNode%22%2C%22source%22%3A%7B%22kind%22%3A%22TrendsQuery%22%2C%22series%22%3A%5B%7B%22kind%22%3A%22EventsNode%22%2C%22event%22%3A%22create-tina-app-finished%22%2C%22name%22%3A%22create-tina-app-finished%22%2C%22math%22%3A%22total%22%7D%5D%2C%22dateRange%22%3A%7B%22date_from%22%3A%22-30d%22%7D%2C%22interval%22%3A%22day%22%2C%22properties%22%3A%7B%22type%22%3A%22AND%22%2C%22values%22%3A%5B%7B%22type%22%3A%22AND%22%2C%22values%22%3A%5B%7B%22key%22%3A%22app-name%22%2C%22operator%22%3A%22is_not%22%2C%22type%22%3A%22event%22%2C%22value%22%3A%5B%22template-repo%22%5D%7D%5D%7D%5D%7D%2C%22breakdownFilter%22%3A%7B%22breakdowns%22%3A%5B%7B%22property%22%3A%22template%22%2C%22type%22%3A%22event%22%7D%5D%7D%2C%22trendsFilter%22%3A%7B%22display%22%3A%22ActionsBarValue%22%2C%22showValuesOnSeries%22%3Atrue%2C%22showLegend%22%3Afalse%7D%7D%7D)\n",
       "note": "Counts are the sum of GitHub's daily unique cloners for Tue 24 Nov to Sun 29 Nov (last Sprint recounted Tue 17 Nov to Sun 22 Nov, same numbers as published), so a person who cloned on two days counts twice.",
       "_template": "metrics"
     },
@@ -571,8 +571,15 @@
     },
     {
       "heading": "ADR Changes",
+      "subsection": false,
+      "body": "See [all ADRs](https://github.com/tinacms/tinacms/tree/main/adr)\n",
+      "_template": "text"
+    },
+    {
+      "heading": "",
       "items": [],
-      "_template": "adrs"
+      "_template": "adrs",
+      "subsection": true
     },
     {
       "heading": "AI Tools",
