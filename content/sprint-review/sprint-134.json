@@ -580,7 +580,7 @@
       "items": [
         {
           "person": "Josh (10x)",
-          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Fable 5.2)\n\nDeepSeek v4.1 Flash \n",
+          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Fable 5.2)\n\nDeepSeek v4.1 Flash\n",
           "limits": "97% used",
           "utilizationToday": "52% used (Thu reset)"
         },
@@ -615,8 +615,8 @@
     }
   ],
   "retro": {
-    "wentWell": "Brook, Josh - on top of support, community response was positive to receivign help \n\nJosh - 2 Epics closed in 2 sprints; CLI and WorkOS\n",
+    "wentWell": "Brook, Josh - on top of support, community response was positive to receiving help\n\nJosh - 2 Epics closed in 2 sprints; CLI and WorkOS\n\nAdam, Hark - TinaCloud CLI video shipped\n",
     "didntGoWell": "",
-    "improvements": "PR reviews are getting faster 🚀 However finding some AI slop getting through; need to put more importance on self-reviewals of spec's and implementation decisions \n"
+    "improvements": "PR reviews are getting faster 🚀 However finding some AI slop getting through; need to put more importance on self-reviewals of spec's and implementation decisions\n"
   }
 }
