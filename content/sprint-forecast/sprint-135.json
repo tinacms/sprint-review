@@ -25,6 +25,24 @@
       "heading": "Forecast Backlog",
       "items": [
         {
+          "title": "✨ Editorial Workflow - Branch Switcher Screen",
+          "url": "https://github.com/tinacms/tinacms/issues/6894",
+          "assignees": "",
+          "estimate": 8,
+          "status": "ready",
+          "origin": "new",
+          "bold": true
+        },
+        {
+          "title": "✨ Editorial Workflow - State Transitioning",
+          "url": "https://github.com/tinacms/tinacms/issues/6896",
+          "assignees": "",
+          "estimate": 8,
+          "status": "ready",
+          "origin": "new",
+          "bold": true
+        },
+        {
           "title": "✨ Plugin System - Content - TinaCloud indexes v4 projects",
           "url": "https://github.com/tinacms/tinacms/issues/7854",
           "assignees": "harley-j",
@@ -139,24 +157,6 @@
           "estimate": 0,
           "status": "inProgress",
           "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "✨ Editorial Workflow - Branch Switcher Screen",
-          "url": "https://github.com/tinacms/tinacms/issues/6894",
-          "assignees": "",
-          "estimate": 8,
-          "status": "ready",
-          "origin": "new",
-          "bold": false
-        },
-        {
-          "title": "✨ Editorial Workflow - State Transitioning",
-          "url": "https://github.com/tinacms/tinacms/issues/6896",
-          "assignees": "",
-          "estimate": 8,
-          "status": "ready",
-          "origin": "new",
           "bold": false
         },
         {
