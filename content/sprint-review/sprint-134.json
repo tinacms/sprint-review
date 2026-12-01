@@ -4,7 +4,8 @@
   "endDate": "2026-12-01T00:00:00.000Z",
   "durationLabel": "1 week",
   "productOwner": "Matt W",
-  "recordingUrl": "",
+  "recordingUrl": "https://youtu.be/6ROWmaA_mBI",
+  "recordingMinutes": 39,
   "attendees": [],
   "email": {
     "subject": "TinaCloud/TinaCMS Sprint 134 Review + Retro",
@@ -577,9 +578,9 @@
     },
     {
       "heading": "",
+      "subsection": true,
       "items": [],
-      "_template": "adrs",
-      "subsection": true
+      "_template": "adrs"
     },
     {
       "heading": "AI Tools",
