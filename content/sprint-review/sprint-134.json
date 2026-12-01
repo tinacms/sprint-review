@@ -6,7 +6,16 @@
   "productOwner": "Matt W",
   "recordingUrl": "https://youtu.be/6ROWmaA_mBI",
   "recordingMinutes": 39,
-  "attendees": [],
+  "attendees": [
+    "Matt W",
+    "Dan",
+    "Brook",
+    "Josh",
+    "Eli",
+    "Harley",
+    "Adam",
+    "Anton"
+  ],
   "email": {
     "subject": "TinaCloud/TinaCMS Sprint 134 Review + Retro",
     "to": "MattWicks@ssw.com.au",
