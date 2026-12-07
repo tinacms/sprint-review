@@ -5,7 +5,11 @@
   "durationLabel": "1 week",
   "productOwner": "Matt W",
   "recordingUrl": "",
-  "attendees": [],
+  "attendees": [
+    "Eli",
+    "Harley",
+    "Cookie"
+  ],
   "email": {
     "subject": "TinaCloud/TinaCMS Sprint 135 Review + Retro",
     "to": "MattWicks@ssw.com.au",
@@ -487,8 +491,8 @@
     }
   ],
   "retro": {
-    "wentWell": "",
-    "didntGoWell": "",
-    "improvements": ""
+    "wentWell": "Harley - CLI released 😁\n",
+    "didntGoWell": "Harley, Cookie: Nobody handed off PBIs & Sprint Review correctly to Harley\n\nCookie: Harley has been told to prioritise non Tina work\n",
+    "improvements": "Cookie: Seek out Brook, Harley needs to come to Brook with questions about WorkOS for handover\n"
   }
 }
