@@ -297,6 +297,11 @@
           "product": "TinaCMS",
           "count": 0,
           "versions": "No new release this Sprint, latest is tinacms 3.15.2 from 9 Nov"
+        },
+        {
+          "product": "TinaCloud-CLI",
+          "count": 1,
+          "versions": "v0.3.1 Released this week :)"
         }
       ],
       "_template": "deployments"
