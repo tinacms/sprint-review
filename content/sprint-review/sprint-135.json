@@ -4,11 +4,15 @@
   "endDate": "2026-12-08T00:00:00.000Z",
   "durationLabel": "1 week",
   "productOwner": "Matt W",
-  "recordingUrl": "",
+  "recordingUrl": "https://youtu.be/cgQtFLBHUUc",
+  "recordingMinutes": 20,
   "attendees": [
     "Eli",
     "Harley",
-    "Cookie"
+    "Cookie",
+    "Adam",
+    "Matt",
+    "Hark"
   ],
   "email": {
     "subject": "TinaCloud/TinaCMS Sprint 135 Review + Retro",
@@ -484,7 +488,7 @@
     {
       "heading": "AI Stats",
       "subsection": false,
-      "body": "![](/uploads/image.png)**Figure: ✅ Copilot was correct - that was the main item completed**\n\n![](/uploads/SCR-20261208-kjmp.png)**Figure: Tiger stats -** [**https://portal.sswtiger.com/tinacloud-tinacms/2026-12-08-102508/**](https://portal.sswtiger.com/tinacloud-tinacms/2026-12-08-102508/)\n",
+      "body": "![](/uploads/image.png)**Figure: ✅ Copilot was correct - that was the main item completed**\n\n![](/uploads/SCR-20261208-kjmp.png)**Figure: Tiger stats -** **[https://portal.sswtiger.com/tinacloud-tinacms/2026-12-08-102508/](https://portal.sswtiger.com/tinacloud-tinacms/2026-12-08-102508/)**\n",
       "placeholder": "Added at the review",
       "items": [],
       "_template": "figures"
