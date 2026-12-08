@@ -32,15 +32,6 @@
       "heading": "Forecast Backlog",
       "items": [
         {
-          "title": "✨ Plugin System - Content - TinaCloud indexes v4 projects",
-          "url": "https://github.com/tinacms/tinacms/issues/7854",
-          "assignees": "harley-j",
-          "estimate": 8,
-          "status": "inProgress",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
           "title": "🐛 Bug | Auth refresh race signs editors out, live refresh token in localStorage | Phase 4.a",
           "url": "https://github.com/tinacms/tinacloud/issues/3715",
           "assignees": "harley-j",
