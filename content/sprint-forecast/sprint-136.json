@@ -25,42 +25,6 @@
       "heading": "Forecast Backlog",
       "items": [
         {
-          "title": "✨ Editorial Workflow - State Transitioning",
-          "url": "https://github.com/tinacms/tinacms/issues/6896",
-          "assignees": "joshbermanssw",
-          "estimate": 2,
-          "status": "inReview",
-          "origin": "carryOver",
-          "bold": true
-        },
-        {
-          "title": "UI | Adding and opening embeds and pictures in rich text",
-          "url": "https://github.com/tinacms/tinacms/issues/8046",
-          "assignees": "joshbermanssw",
-          "estimate": 2,
-          "status": "inReview",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "💄 Emails | Align automated emails with the Tina style guide",
-          "url": "https://github.com/tinacms/tinacloud/issues/4695",
-          "assignees": "designbyalex",
-          "estimate": 2,
-          "status": "inReview",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "Astro TinaDocs template (tina-docs-astro)",
-          "url": "https://github.com/tinacms/tinacms/issues/7984",
-          "assignees": "joshbermanssw",
-          "estimate": 1,
-          "status": "inReview",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
           "title": "✨ Plugin System - Content - TinaCloud indexes v4 projects",
           "url": "https://github.com/tinacms/tinacms/issues/7854",
           "assignees": "harley-j",
@@ -70,73 +34,10 @@
           "bold": false
         },
         {
-          "title": "Make a YouTube guide for the TinaCloud Deploy to Vercel and Deploy to Cloudflare flows",
-          "url": "https://github.com/tinacms/tinacms/issues/8100",
-          "assignees": "joshbermanssw",
-          "estimate": 4,
-          "status": "inProgress",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "✨ Plugin System - MCP",
-          "url": "https://github.com/tinacms/tinacms/issues/8115",
-          "assignees": "joshbermanssw",
-          "estimate": 2,
-          "status": "inProgress",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "fix(tinacms): keep the login modal busy during the TinaCloud sign-in redirect",
-          "url": "https://github.com/tinacms/tinacms/issues/8105",
-          "assignees": "kulesy",
-          "estimate": 0,
-          "status": "inProgress",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "✨ Editorial Workflow: Show save progress in a non-blocking corner widget",
-          "url": "https://github.com/tinacms/tinacms/issues/7630",
-          "assignees": "joshbermanssw",
-          "estimate": 1,
-          "status": "blocked",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "✨ MCP - Register site MCP addresses with WorkOS and accept their tokens",
-          "url": "https://github.com/tinacms/tinacloud/issues/4759",
-          "assignees": "joshbermanssw",
-          "estimate": 1,
-          "status": "ready",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "Social media - Monitor Tina socials - Sprint 136",
-          "url": "",
-          "assignees": "",
-          "estimate": 4,
-          "status": "ready",
-          "origin": "new",
-          "bold": false
-        },
-        {
-          "title": "Support - Monitor Discord Chat - Sprint 136",
-          "url": "https://github.com/tinacms/tinacloud/issues/4769",
-          "assignees": "",
-          "estimate": 4,
-          "status": "ready",
-          "origin": "new",
-          "bold": false
-        },
-        {
-          "title": "Support - Tech Debt Payback - Sprint 136",
-          "url": "https://github.com/tinacms/tinacloud/issues/4770",
-          "assignees": "",
-          "estimate": 4,
+          "title": "🐛 Bug | Auth refresh race signs editors out, live refresh token in localStorage | Phase 4.a",
+          "url": "https://github.com/tinacms/tinacloud/issues/3715",
+          "assignees": "harley-j",
+          "estimate": 16,
           "status": "ready",
           "origin": "new",
           "bold": false
