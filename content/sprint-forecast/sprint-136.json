@@ -5,7 +5,14 @@
   "durationLabel": "1 week",
   "productOwner": "Matt W",
   "recordingUrl": "",
-  "attendees": [],
+  "attendees": [
+    "Eli",
+    "Harley",
+    "Adam",
+    "Cookie",
+    "Matt",
+    "Hark"
+  ],
   "email": {
     "subject": "TinaCloud/TinaCMS Sprint 136 Forecast",
     "to": "MattWicks@ssw.com.au",
