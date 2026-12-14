@@ -1,0 +1,152 @@
+{
+  "number": 137,
+  "startDate": "2026-12-15T00:00:00.000Z",
+  "endDate": "2026-12-22T00:00:00.000Z",
+  "durationLabel": "1 week",
+  "productOwner": "Matt W",
+  "recordingUrl": "",
+  "attendees": [],
+  "email": {
+    "subject": "TinaCloud/TinaCMS Sprint 137 Forecast",
+    "to": "MattWicks@ssw.com.au",
+    "cc": "SSWSprintReviews@ssw.com.au; AdamCogan@ssw.com.au; SSWTinaCloud@ssw.com.au; Calum@ssw.com.au"
+  },
+  "capacity": "~44 pts (3-Sprint average of 49, 10% buffer)",
+  "goals": [
+    {
+      "status": "suggested",
+      "title": "TinaCloud invites",
+      "text": "Get invitees who sign up in another browser onto their project (tinacloud#4787)."
+    }
+  ],
+  "scopeNote": "The Team will do its best to deliver this set of features (Scope), to a defined quality standard (Definition of Done) by the end of the sprint. Ideally, the team will deliver what they forecast, or even a bit more, but this can't be guaranteed.",
+  "sections": [
+    {
+      "heading": "Forecast Backlog",
+      "items": [
+        {
+          "title": "🐛 Invites | Invitees who sign up in another browser never join the project",
+          "url": "https://github.com/tinacms/tinacloud/issues/4787",
+          "assignees": "kulesy",
+          "estimate": 8,
+          "status": "inProgress",
+          "origin": "carryOver",
+          "bold": true
+        },
+        {
+          "title": "UI | Adding and opening embeds and pictures in rich text",
+          "url": "https://github.com/tinacms/tinacms/issues/8046",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 2,
+          "status": "inReview",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "💄 Emails | Align automated emails with the Tina style guide",
+          "url": "https://github.com/tinacms/tinacloud/issues/4695",
+          "assignees": "designbyalex",
+          "estimate": 2,
+          "status": "inReview",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "✨ Plugin System - MCP",
+          "url": "https://github.com/tinacms/tinacms/issues/8115",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 2,
+          "status": "inReview",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "Astro TinaDocs template (tina-docs-astro)",
+          "url": "https://github.com/tinacms/tinacms/issues/7984",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 1,
+          "status": "inReview",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "Make a YouTube guide for the TinaCloud Deploy to Vercel and Deploy to Cloudflare flows",
+          "url": "https://github.com/tinacms/tinacms/issues/8100",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 4,
+          "status": "inProgress",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "✨ Editorial Workflow: Show save progress in a non-blocking corner widget",
+          "url": "https://github.com/tinacms/tinacms/issues/7630",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 1,
+          "status": "inProgress",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "✨ MCP - Register site MCP addresses with WorkOS and accept their tokens",
+          "url": "https://github.com/tinacms/tinacloud/issues/4759",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 1,
+          "status": "inProgress",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "fix: send invitees with an existing account to sign-in instead of sign-up",
+          "url": "https://github.com/tinacms/tinacloud/pull/4778",
+          "assignees": "",
+          "estimate": 0,
+          "status": "inProgress",
+          "origin": "carryOver",
+          "bold": false
+        },
+        {
+          "title": "Social media - Monitor Tina socials - Sprint 137",
+          "url": "",
+          "assignees": "",
+          "estimate": 4,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "Support - Monitor Discord Chat - Sprint 137",
+          "url": "https://github.com/tinacms/tinacloud/issues/4795",
+          "assignees": "",
+          "estimate": 4,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "Support - Tech Debt Payback - Sprint 137",
+          "url": "https://github.com/tinacms/tinacloud/issues/4796",
+          "assignees": "",
+          "estimate": 4,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        }
+      ],
+      "note": "",
+      "_template": "backlog"
+    },
+    {
+      "heading": "AI Stats - Copilot",
+      "body": "",
+      "placeholder": "Added at the review",
+      "items": [],
+      "_template": "figures"
+    },
+    {
+      "body": "This is as per the rule [Do you create a Sprint Forecast?](https://www.ssw.com.au/rules/do-you-create-a-sprint-forecast-aka-the-functionality-that-will-be-developed-during-the-sprint)\n",
+      "small": true,
+      "_template": "text"
+    }
+  ]
+}

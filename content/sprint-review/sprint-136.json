@@ -1,0 +1,479 @@
+{
+  "number": 136,
+  "startDate": "2026-12-08T00:00:00.000Z",
+  "endDate": "2026-12-15T00:00:00.000Z",
+  "durationLabel": "1 week",
+  "productOwner": "Matt W",
+  "recordingUrl": "",
+  "attendees": [],
+  "email": {
+    "subject": "TinaCloud/TinaCMS Sprint 136 Review + Retro",
+    "to": "MattWicks@ssw.com.au",
+    "cc": "SSWSprintReviews@ssw.com.au; AdamCogan@ssw.com.au; SSWTinaCloud@ssw.com.au; Calum@ssw.com.au"
+  },
+  "goals": [
+    {
+      "status": "done",
+      "title": "v4 TinaCMS",
+      "text": "State Transitioning is done (tinacms#6896), which completes the Editorial Workflow sub-epic (4 of 4)."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hours worked",
+      "items": [
+        {
+          "team": "TinaCloud",
+          "hours": 72,
+          "previousHours": 63,
+          "body": "![](/uploads/sprint-136/hours-tinacloud-136.png)\n\nHours worked this Sprint for TinaCloud - 63 hours last Sprint (Tue 1 Dec to Mon 7 Dec), 72 hours this Sprint (Tue 8 Dec to Mon 14 Dec) - [PowerBI](https://app.powerbi.com/groups/3fe9ebc5-63d6-4385-820b-adbe178ccfa0/reports/60bb889c-0ebf-4ec7-bee7-01669d85bfce/36535e36d85a16a03330?experience=power-bi)\n",
+          "caption": ""
+        },
+        {
+          "team": "TinaCMS",
+          "hours": 0,
+          "previousHours": 56,
+          "body": "![](/uploads/sprint-136/hours-tinacms-136.png)\n\nHours worked this Sprint for TinaCMS - 56 hours last Sprint (Tue 1 Dec to Mon 7 Dec), 0 hours this Sprint (Tue 8 Dec to Mon 14 Dec) - [PowerBI](https://app.powerbi.com/groups/3fe9ebc5-63d6-4385-820b-adbe178ccfa0/reports/60bb889c-0ebf-4ec7-bee7-01669d85bfce/36535e36d85a16a03330?experience=power-bi)\n",
+          "caption": ""
+        }
+      ],
+      "_template": "hours"
+    },
+    {
+      "heading": "1. Sprint Backlog",
+      "items": [
+        {
+          "title": "✨ Editorial Workflow - State Transitioning",
+          "url": "https://github.com/tinacms/tinacms/issues/6896",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 2,
+          "status": "done",
+          "bonus": true,
+          "bold": true
+        },
+        {
+          "title": "🐛 Bug | Auth refresh race signs editors out, live refresh token in localStorage | Phase 4.a",
+          "url": "https://github.com/tinacms/tinacloud/issues/3715",
+          "assignees": "harley-j",
+          "estimate": 16,
+          "status": "done",
+          "bonus": false,
+          "bold": true
+        },
+        {
+          "title": "CI test step spends most of its 12–23 minutes outside the tests",
+          "url": "https://github.com/tinacms/tinacloud/issues/4785",
+          "assignees": "wicksipedia",
+          "estimate": 2,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "🐛 v4 Recent documents shows a file name instead of the title right after a save",
+          "url": "https://github.com/tinacms/tinacms/issues/8133",
+          "assignees": "isaaclombardssw",
+          "estimate": 2,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "🐛 v4 Delete confirm can't tell two referrers with the same title apart",
+          "url": "https://github.com/tinacms/tinacms/issues/8135",
+          "assignees": "isaaclombardssw",
+          "estimate": 2,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "🐛 v4 A save hook's reject() message never reaches the editor",
+          "url": "https://github.com/tinacms/tinacms/issues/8137",
+          "assignees": "isaaclombardssw",
+          "estimate": 2,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "fix(tinacms): keep the login modal busy during the TinaCloud sign-in redirect",
+          "url": "https://github.com/tinacms/tinacms/pull/8105",
+          "assignees": "kulesy",
+          "estimate": 0,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "⚡ CI - Cut the \"Run tests\" step time in Build serverless",
+          "url": "https://github.com/tinacms/tinacloud/pull/4786",
+          "assignees": "",
+          "estimate": 0,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "🐛 Git Authoring setup: let new users pick Act as bot without GitHub",
+          "url": "https://github.com/tinacms/tinacloud/pull/4780",
+          "assignees": "wicksipedia",
+          "estimate": 0,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "fix(infra): bring the identity router back under the Lambda env budget",
+          "url": "https://github.com/tinacms/tinacloud/pull/4792",
+          "assignees": "",
+          "estimate": 0,
+          "status": "done",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "UI | Adding and opening embeds and pictures in rich text",
+          "url": "https://github.com/tinacms/tinacms/issues/8046",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 2,
+          "status": "inReview",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "💄 Emails | Align automated emails with the Tina style guide",
+          "url": "https://github.com/tinacms/tinacloud/issues/4695",
+          "assignees": "designbyalex",
+          "estimate": 2,
+          "status": "inReview",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "✨ Plugin System - MCP",
+          "url": "https://github.com/tinacms/tinacms/issues/8115",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 2,
+          "status": "inReview",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "Astro TinaDocs template (tina-docs-astro)",
+          "url": "https://github.com/tinacms/tinacms/issues/7984",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 1,
+          "status": "inReview",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "🐛 Invites | Invitees who sign up in another browser never join the project",
+          "url": "https://github.com/tinacms/tinacloud/issues/4787",
+          "assignees": "kulesy",
+          "estimate": 8,
+          "status": "inProgress",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "Make a YouTube guide for the TinaCloud Deploy to Vercel and Deploy to Cloudflare flows",
+          "url": "https://github.com/tinacms/tinacms/issues/8100",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 4,
+          "status": "inProgress",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "✨ Editorial Workflow: Show save progress in a non-blocking corner widget",
+          "url": "https://github.com/tinacms/tinacms/issues/7630",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 1,
+          "status": "inProgress",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "✨ MCP - Register site MCP addresses with WorkOS and accept their tokens",
+          "url": "https://github.com/tinacms/tinacloud/issues/4759",
+          "assignees": "kulesy, joshbermanssw",
+          "estimate": 1,
+          "status": "inProgress",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "fix: send invitees with an existing account to sign-in instead of sign-up",
+          "url": "https://github.com/tinacms/tinacloud/pull/4778",
+          "assignees": "",
+          "estimate": 0,
+          "status": "inProgress",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "Support - Monitor Discord Chat - Sprint 136",
+          "url": "https://github.com/tinacms/tinacloud/issues/4769",
+          "assignees": "",
+          "estimate": 4,
+          "status": "ready",
+          "bonus": true,
+          "bold": false
+        },
+        {
+          "title": "Support - Tech Debt Payback - Sprint 136",
+          "url": "https://github.com/tinacms/tinacloud/issues/4770",
+          "assignees": "",
+          "estimate": 4,
+          "status": "ready",
+          "bonus": true,
+          "bold": false
+        }
+      ],
+      "note": "",
+      "_template": "backlog"
+    },
+    {
+      "heading": "2. Sprint Burnup",
+      "body": "![](/uploads/sprint-136/burnup-136.png)\n\nSprint Burnup - 26 of 55 points closed - [Sprint Burnup · TinaCloud](https://github.com/orgs/tinacms/projects/38/insights/4?period=custom\\&start_date=2026-12-08\\&end_date=2026-12-15)\n",
+      "placeholder": "",
+      "_template": "figures"
+    },
+    {
+      "heading": "3. Production Deployments",
+      "items": [
+        {
+          "product": "TinaCloud",
+          "count": 0,
+          "versions": "No production release this Sprint, latest is 2026.11.10 from 27 Nov"
+        },
+        {
+          "product": "TinaCMS",
+          "count": 0,
+          "versions": "No new release this Sprint, latest is tinacms 3.15.2 from 9 Nov"
+        },
+        {
+          "product": "TinaCloud-CLI",
+          "count": 0,
+          "versions": "No new release this Sprint, latest is v0.3.1 from 3 Dec"
+        }
+      ],
+      "_template": "deployments"
+    },
+    {
+      "heading": "4. Application Health",
+      "body": "![](/uploads/sprint-136/health-136.png)\n\nApplication Health Dashboard Overview over the last week. 🔑 Identity API HTTP 5xx fell from 92 to 87. 🖼️ Content API HTTP 5xx fell from 435 to 356 - [TinaCloud CloudWatch Dashboard](https://us-east-1.console.aws.amazon.com/cloudwatch/home?region=us-east-1#dashboards/dashboard/tinacloud-overview)\n",
+      "placeholder": "",
+      "_template": "figures"
+    },
+    {
+      "heading": "5. TinaCloud PostHog Metrics",
+      "body": "",
+      "placeholder": "Waiting on a PostHog sign-in",
+      "_template": "figures"
+    },
+    {
+      "heading": "6. TinaCMS PostHog Metrics",
+      "body": "",
+      "placeholder": "Waiting on a PostHog sign-in",
+      "_template": "figures"
+    },
+    {
+      "heading": "7. Cloners of Starter Templates",
+      "labelHeading": "Repo",
+      "items": [
+        {
+          "label": "tinacms/tina-self-hosted-demo",
+          "url": "https://github.com/tinacms/tina-self-hosted-demo/graphs/traffic",
+          "previous": 25,
+          "current": 43
+        },
+        {
+          "label": "tinacms/tina-astro-starter",
+          "url": "https://github.com/tinacms/tina-astro-starter/graphs/traffic",
+          "previous": 62,
+          "current": 42
+        },
+        {
+          "label": "tinacms/tina-docs",
+          "url": "https://github.com/tinacms/tina-docs/graphs/traffic",
+          "previous": 44,
+          "current": 27
+        },
+        {
+          "label": "tinacms/tina-nextjs-starter",
+          "url": "https://github.com/tinacms/tina-nextjs-starter/graphs/traffic",
+          "previous": 17,
+          "current": 18
+        },
+        {
+          "label": "tinacms/tina-react-starter",
+          "url": "https://github.com/tinacms/tina-react-starter/graphs/traffic",
+          "previous": 50,
+          "current": 16
+        }
+      ],
+      "body": "The create-tina-app chart is waiting on a PostHog sign-in.\n",
+      "note": "Counts are the sum of GitHub's daily unique cloners for Tue 8 Dec to Sun 13 Dec (last Sprint recounted Tue 1 Dec to Sun 6 Dec, same numbers as published), so a person who cloned on two days counts twice.",
+      "_template": "metrics"
+    },
+    {
+      "heading": "8. TinaCMS NPM Version Distribution",
+      "body": "![](/uploads/sprint-136/npm-136.png)\n\nTinaCMS version downloads over the last week, the most popular version is v3.15.x with 33.2k total downloads (up 10% on the previous period), ahead of v3.14.x on 6.3k (down 11%) and v3.11.x on 934 (down 9%) - [Tina Tracker](https://tina-dashboard-nine.vercel.app/downloads)\n",
+      "placeholder": "",
+      "_template": "figures"
+    },
+    {
+      "heading": "Epics - Progress",
+      "items": [
+        {
+          "name": "TinaCloud - ✨ Auth Migration - Cognito to WorkOS",
+          "url": "https://github.com/tinacms/tinacloud/issues/3097",
+          "group": "In Progress",
+          "done": 46,
+          "total": 47,
+          "previousPercent": 91
+        },
+        {
+          "name": "TinaCMS v4 Forms System Rebuild",
+          "url": "https://github.com/tinacms/tinacms/issues/6834",
+          "group": "In Progress",
+          "done": 7,
+          "total": 9,
+          "previousPercent": 78
+        },
+        {
+          "name": "TinaCMS v4 Plugin-Based Architecture",
+          "url": "https://github.com/tinacms/tinacms/issues/6831",
+          "group": "In Progress",
+          "done": 14,
+          "total": 23,
+          "previousPercent": 61
+        },
+        {
+          "name": "TinaCMS v4 Field Type Implementation",
+          "url": "https://github.com/tinacms/tinacms/issues/6835",
+          "group": "In Progress",
+          "done": 12,
+          "total": 12,
+          "previousPercent": 100
+        },
+        {
+          "name": "TinaCMS v4 UI/UX Overhaul",
+          "url": "https://github.com/tinacms/tinacms/issues/6833",
+          "group": "In Progress",
+          "done": 2,
+          "total": 4,
+          "previousPercent": 50
+        },
+        {
+          "name": "TinaCMS v4 UI/UX Overhaul - Design System Implementation",
+          "url": "https://github.com/tinacms/tinacms/issues/7899",
+          "group": "In Progress",
+          "done": 33,
+          "total": 37,
+          "previousPercent": 92
+        },
+        {
+          "name": "TinaCMS - ⬆️ v4 (umbrella)",
+          "url": "https://github.com/tinacms/tinacms/issues/6830",
+          "group": "TinaCMS v4",
+          "done": 2,
+          "total": 7,
+          "previousPercent": 14
+        },
+        {
+          "name": "TinaCMS v4 General/Foundation",
+          "url": "https://github.com/tinacms/tinacms/issues/6837",
+          "group": "TinaCMS v4",
+          "done": 2,
+          "total": 8,
+          "previousPercent": 25
+        },
+        {
+          "name": "TinaCMS v4 Editorial Workflow",
+          "url": "https://github.com/tinacms/tinacms/issues/6832",
+          "group": "TinaCMS v4",
+          "done": 4,
+          "total": 4,
+          "previousPercent": 75
+        },
+        {
+          "name": "TinaCMS v4 Live Testing",
+          "url": "https://github.com/tinacms/tinacms/issues/6836",
+          "group": "TinaCMS v4",
+          "done": 0,
+          "total": 2,
+          "previousPercent": 0
+        }
+      ],
+      "sourceLabel": "Epics · TinaCloud",
+      "sourceUrl": "https://github.com/orgs/tinacms/projects/38/views/12",
+      "_template": "progress"
+    },
+    {
+      "heading": "R&D",
+      "entries": [],
+      "placeholder": "Added at the review",
+      "_template": "list"
+    },
+    {
+      "heading": "ADR Changes",
+      "subsection": false,
+      "body": "See [all ADRs](https://github.com/tinacms/tinacms/tree/main/adr)\n",
+      "_template": "text"
+    },
+    {
+      "heading": "",
+      "subsection": true,
+      "items": [],
+      "_template": "adrs"
+    },
+    {
+      "heading": "AI Tools",
+      "subsection": false,
+      "items": [
+        {
+          "person": "Josh (10x)",
+          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Fable 5.2)\n\nDeepSeek v4.1 Flash\n",
+          "limits": "",
+          "utilizationToday": ""
+        },
+        {
+          "person": "Brook (Plus)",
+          "tools": "Codex (GPT-6.1 Terra)\n",
+          "limits": "",
+          "utilizationToday": ""
+        },
+        {
+          "person": "Alex (10x)",
+          "tools": "Claude Code (Opus 5.5)\n",
+          "limits": "",
+          "utilizationToday": ""
+        },
+        {
+          "person": "Harley (5x)",
+          "tools": "Claude Code (Fable 5.2 & Sonnet 5.5)\n",
+          "limits": "",
+          "utilizationToday": ""
+        }
+      ],
+      "_template": "teamAiTools"
+    },
+    {
+      "heading": "AI Stats",
+      "subsection": false,
+      "body": "",
+      "placeholder": "Added at the review",
+      "items": [],
+      "_template": "figures"
+    }
+  ],
+  "retro": {
+    "wentWell": "",
+    "didntGoWell": "",
+    "improvements": ""
+  }
+}
