@@ -4,7 +4,21 @@
   "endDate": "2026-12-15T00:00:00.000Z",
   "durationLabel": "1 week",
   "productOwner": "Matt W",
-  "recordingUrl": "",
+  "recordingUrl": "https://youtu.be/vVVhvZMNNHU",
+  "recordingMinutes": 16,
+  "attendees": [
+    "Eli",
+    "Matt",
+    "Harley",
+    "Josh",
+    "Kaha",
+    "Anton",
+    "Adam",
+    "Gordon",
+    "Hark",
+    "Brook",
+    "Dan"
+  ],
   "email": {
     "subject": "TinaCloud/TinaCMS Sprint 136 Review + Retro",
     "to": "MattWicks@ssw.com.au",
