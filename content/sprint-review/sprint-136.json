@@ -57,7 +57,7 @@
           "estimate": 16,
           "status": "done",
           "bonus": false,
-          "bold": true
+          "bold": false
         },
         {
           "title": "CI test step spends most of its 12–23 minutes outside the tests",
