@@ -445,6 +445,12 @@
           "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Haiku 5.5)\n",
           "limits": "90%",
           "utilizationToday": "12%"
+        },
+        {
+          "person": "Wicksy (5x)",
+          "tools": "Claude Code (all models), Codex (6.3 Astra), Antigravity Neon\n",
+          "limits": "N/A",
+          "utilizationToday": "24%, 1%, 37% "
         }
       ],
       "_template": "teamAiTools"
