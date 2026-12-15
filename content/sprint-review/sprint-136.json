@@ -330,10 +330,26 @@
         {
           "name": "TinaCloud - ✨ Auth Migration - Cognito to WorkOS",
           "url": "https://github.com/tinacms/tinacloud/issues/3097",
-          "group": "In Progress",
+          "group": "Done",
           "done": 47,
           "total": 47,
           "previousPercent": 91
+        },
+        {
+          "name": "TinaCMS v4 Editorial Workflow",
+          "url": "https://github.com/tinacms/tinacms/issues/6832",
+          "group": "Done",
+          "done": 4,
+          "total": 4,
+          "previousPercent": 75
+        },
+        {
+          "name": "TinaCMS v4 Field Type Implementation",
+          "url": "https://github.com/tinacms/tinacms/issues/6835",
+          "group": "Done",
+          "done": 12,
+          "total": 12,
+          "previousPercent": 100
         },
         {
           "name": "TinaCloud - 🧹 Post-migration work and cleanup after the WorkOS cutover",
@@ -357,14 +373,6 @@
           "done": 14,
           "total": 23,
           "previousPercent": 61
-        },
-        {
-          "name": "TinaCMS v4 Field Type Implementation",
-          "url": "https://github.com/tinacms/tinacms/issues/6835",
-          "group": "In Progress",
-          "done": 12,
-          "total": 12,
-          "previousPercent": 100
         },
         {
           "name": "TinaCMS v4 UI/UX Overhaul",
@@ -397,14 +405,6 @@
           "done": 2,
           "total": 8,
           "previousPercent": 25
-        },
-        {
-          "name": "TinaCMS v4 Editorial Workflow",
-          "url": "https://github.com/tinacms/tinacms/issues/6832",
-          "group": "TinaCMS v4",
-          "done": 4,
-          "total": 4,
-          "previousPercent": 75
         },
         {
           "name": "TinaCMS v4 Live Testing",
