@@ -336,6 +336,13 @@
           "previousPercent": 91
         },
         {
+          "name": "TinaCloud - 🧹 Post-migration work and cleanup after the WorkOS cutover",
+          "url": "https://github.com/tinacms/tinacloud/issues/4400",
+          "group": "In Progress",
+          "done": 2,
+          "total": 21
+        },
+        {
           "name": "TinaCMS v4 Forms System Rebuild",
           "url": "https://github.com/tinacms/tinacms/issues/6834",
           "group": "In Progress",
