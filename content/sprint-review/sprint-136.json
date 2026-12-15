@@ -344,6 +344,13 @@
           "previousPercent": 75
         },
         {
+          "name": "TinaCMS v4 UI/UX Overhaul - UI/UX Review",
+          "url": "https://github.com/tinacms/tinacms/issues/6897",
+          "group": "Done",
+          "done": 11,
+          "total": 11
+        },
+        {
           "name": "TinaCMS v4 Field Type Implementation",
           "url": "https://github.com/tinacms/tinacms/issues/6835",
           "group": "Done",
@@ -378,7 +385,7 @@
           "name": "TinaCMS v4 UI/UX Overhaul",
           "url": "https://github.com/tinacms/tinacms/issues/6833",
           "group": "In Progress",
-          "done": 2,
+          "done": 3,
           "total": 4,
           "previousPercent": 50
         },
