@@ -5,7 +5,6 @@
   "durationLabel": "1 week",
   "productOwner": "Matt W",
   "recordingUrl": "",
-  "attendees": [],
   "email": {
     "subject": "TinaCloud/TinaCMS Sprint 136 Review + Retro",
     "to": "MattWicks@ssw.com.au",
@@ -14,8 +13,8 @@
   "goals": [
     {
       "status": "done",
-      "title": "v4 TinaCMS",
-      "text": "State Transitioning is done (tinacms#6896), which completes the Editorial Workflow sub-epic (4 of 4)."
+      "title": "WorkOS Migration",
+      "text": "Finish out the WorkOS migration Epic "
     }
   ],
   "sections": [
