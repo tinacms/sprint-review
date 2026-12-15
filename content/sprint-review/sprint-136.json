@@ -458,8 +458,8 @@
     {
       "heading": "AI Stats",
       "subsection": false,
-      "body": "",
-      "placeholder": "Added at the review",
+      "body": "![](/uploads/sprint-136/ai-review.png)**Figure: ✅ Copilot was correct - that was the main item completed**\n",
+      "placeholder": "",
       "items": [],
       "_template": "figures"
     }

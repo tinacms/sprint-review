@@ -183,8 +183,8 @@
     },
     {
       "heading": "AI Stats - Copilot",
-      "body": "",
-      "placeholder": "Added at the review",
+      "body": "![](/uploads/sprint-137/ai-forecast.png)**Figure: ✅ Copilot was correct - invites on phones is our goal**\n",
+      "placeholder": "",
       "items": [],
       "_template": "figures"
     },
