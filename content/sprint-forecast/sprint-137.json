@@ -43,15 +43,6 @@
           "bold": false
         },
         {
-          "title": "💄 Emails | Align automated emails with the Tina style guide",
-          "url": "https://github.com/tinacms/tinacloud/issues/4695",
-          "assignees": "designbyalex",
-          "estimate": 2,
-          "status": "inReview",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
           "title": "✨ Plugin System - MCP",
           "url": "https://github.com/tinacms/tinacms/issues/8115",
           "assignees": "kulesy, joshbermanssw",
@@ -66,15 +57,6 @@
           "assignees": "kulesy, joshbermanssw",
           "estimate": 1,
           "status": "inReview",
-          "origin": "carryOver",
-          "bold": false
-        },
-        {
-          "title": "Make a YouTube guide for the TinaCloud Deploy to Vercel and Deploy to Cloudflare flows",
-          "url": "https://github.com/tinacms/tinacms/issues/8100",
-          "assignees": "kulesy, joshbermanssw",
-          "estimate": 4,
-          "status": "inProgress",
           "origin": "carryOver",
           "bold": false
         },
@@ -106,11 +88,74 @@
           "bold": false
         },
         {
-          "title": "Social media - Monitor Tina socials - Sprint 137",
-          "url": "",
-          "assignees": "",
+          "title": "🔒 Security: CORS wildcard site_url matches any origin",
+          "url": "https://github.com/tinacms/tinacloud/issues/3582",
+          "assignees": "kulesy",
+          "estimate": 8,
+          "status": "done",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "🧹 Auth | Accept only WorkOS tokens",
+          "url": "https://github.com/tinacms/tinacloud/issues/4401",
+          "assignees": "harley-j",
+          "estimate": 8,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "🛂 Auth | Cascade account deletion and disable to WorkOS",
+          "url": "https://github.com/tinacms/tinacloud/issues/4144",
+          "assignees": "KahaMason",
+          "estimate": 2,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "🛂 Identity | Record WorkOS logins the way the Cognito login trigger does",
+          "url": "https://github.com/tinacms/tinacloud/issues/4275",
+          "assignees": "KahaMason",
           "estimate": 4,
           "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "🧹 Auth | Remove the Cognito fallback from editor sign-in",
+          "url": "https://github.com/tinacms/tinacloud/issues/4402",
+          "assignees": "KahaMason",
+          "estimate": 4,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "🧹 Identity | Remove the Cognito sign-up endpoints and pool triggers",
+          "url": "https://github.com/tinacms/tinacloud/issues/4403",
+          "assignees": "KahaMason",
+          "estimate": 4,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "Invite emails don't JSON-encode the invitee's name, so a quote breaks the email or rewrites its link",
+          "url": "https://github.com/tinacms/tinacloud/issues/4742",
+          "assignees": "KahaMason",
+          "estimate": 4,
+          "status": "ready",
+          "origin": "new",
+          "bold": false
+        },
+        {
+          "title": "🐛 Billing | Turn on automatic tax for older subscriptions",
+          "url": "https://github.com/tinacms/tinacloud/issues/4777",
+          "assignees": "KahaMason",
+          "estimate": 2,
+          "status": "needsTriage",
           "origin": "new",
           "bold": false
         },
