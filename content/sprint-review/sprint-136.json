@@ -436,7 +436,7 @@
       "items": [
         {
           "person": "Harley (5x)",
-          "tools": "Claude Code (Fable 5.2 & Sonnet 5.5)\n",
+          "tools": "Claude Code (Opus 5.5 & Sonnet 5.5)\n",
           "limits": "20%",
           "utilizationToday": "47%"
         },
