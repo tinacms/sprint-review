@@ -437,8 +437,8 @@
         {
           "person": "Harley (5x)",
           "tools": "Claude Code (Fable 5.2 & Sonnet 5.5)\n",
-          "limits": "",
-          "utilizationToday": ""
+          "limits": "20%",
+          "utilizationToday": "47%"
         },
         {
           "person": "Eli (20x)",
