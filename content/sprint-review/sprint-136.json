@@ -435,28 +435,16 @@
       "subsection": false,
       "items": [
         {
-          "person": "Josh (10x)",
-          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Fable 5.2)\n\nDeepSeek v4.1 Flash\n",
-          "limits": "",
-          "utilizationToday": ""
-        },
-        {
-          "person": "Brook (Plus)",
-          "tools": "Codex (GPT-6.1 Terra)\n",
-          "limits": "",
-          "utilizationToday": ""
-        },
-        {
-          "person": "Alex (10x)",
-          "tools": "Claude Code (Opus 5.5)\n",
-          "limits": "",
-          "utilizationToday": ""
-        },
-        {
           "person": "Harley (5x)",
           "tools": "Claude Code (Fable 5.2 & Sonnet 5.5)\n",
           "limits": "",
           "utilizationToday": ""
+        },
+        {
+          "person": "Eli (20x)",
+          "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Haiku 5.5)\n",
+          "limits": "90%",
+          "utilizationToday": "32%"
         }
       ],
       "_template": "teamAiTools"
