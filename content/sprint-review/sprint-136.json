@@ -444,7 +444,7 @@
           "person": "Eli (20x)",
           "tools": "Claude Code (Opus 5.5, Sonnet 5.5, Haiku 5.5)\n",
           "limits": "90%",
-          "utilizationToday": "32%"
+          "utilizationToday": "12%"
         }
       ],
       "_template": "teamAiTools"
