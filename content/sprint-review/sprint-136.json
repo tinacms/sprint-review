@@ -269,14 +269,14 @@
     },
     {
       "heading": "5. TinaCloud PostHog Metrics",
-      "body": "",
-      "placeholder": "Waiting on a PostHog sign-in",
+      "body": "![](/uploads/sprint-136/commits-136.png)\n\nTotal Commits processed by TinaCloud over the last 6 months, total commits (aka spits) over the last month was 34,643 (down 12% on the previous period) - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n\n![](/uploads/sprint-136/onboarding-136.png)\n\nUser onboarding over the last 7 days - 282 accounts were created, 43% (121) went on to create a project and 22% (63) committed.\\\nOf 116 invited collaborators, 53% (62) were added and 24% (28) committed - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n\n![](/uploads/sprint-136/projects-136.png)\n\nOrganisation and project creation over the last 7 days - 283 new organisations, up from 278 last Sprint - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/615466)\n",
+      "placeholder": "",
       "_template": "figures"
     },
     {
       "heading": "6. TinaCMS PostHog Metrics",
-      "body": "",
-      "placeholder": "Waiting on a PostHog sign-in",
+      "body": "![](/uploads/sprint-136/dau-136.png)\n\nDaily active users over the last 30 days - peaking at 716 on 19 November, 694 on 24 November and 620 in early December (dips are weekends) - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/1284436)\n\n![](/uploads/sprint-136/geo-136.png)\n\nDistribution of unique TinaCMS users over the last 30 days - US is our top country with 1,541 users, down 70 on the prior 30 days, ahead of Germany on 575 and the UK on 474 - [PostHog Dashboard](https://us.posthog.com/project/237683/dashboard/1284436)\n",
+      "placeholder": "",
       "_template": "figures"
     },
     {
@@ -314,7 +314,7 @@
           "current": 16
         }
       ],
-      "body": "The create-tina-app chart is waiting on a PostHog sign-in.\n",
+      "body": "![](/uploads/sprint-136/create-tina-app-136.png)\n\nCompleted create-tina-app runs by starter template over the last 30 days, excluding our own CI runs - tina-astro-starter 111, tina-nextjs-starter 26, basic 4, tina-docs 3, tinasaurus 3, tina-hugo-starter 1 and tina-remix-starter 1 - [PostHog](https://us.posthog.com/project/237683/insights/new#q=%7B%22kind%22%3A%22InsightVizNode%22%2C%22source%22%3A%7B%22kind%22%3A%22TrendsQuery%22%2C%22series%22%3A%5B%7B%22kind%22%3A%22EventsNode%22%2C%22event%22%3A%22create-tina-app-finished%22%2C%22name%22%3A%22create-tina-app-finished%22%2C%22math%22%3A%22total%22%7D%5D%2C%22dateRange%22%3A%7B%22date_from%22%3A%22-30d%22%7D%2C%22interval%22%3A%22day%22%2C%22properties%22%3A%7B%22type%22%3A%22AND%22%2C%22values%22%3A%5B%7B%22type%22%3A%22AND%22%2C%22values%22%3A%5B%7B%22key%22%3A%22app-name%22%2C%22operator%22%3A%22is_not%22%2C%22type%22%3A%22event%22%2C%22value%22%3A%5B%22template-repo%22%5D%7D%5D%7D%5D%7D%2C%22breakdownFilter%22%3A%7B%22breakdowns%22%3A%5B%7B%22property%22%3A%22template%22%2C%22type%22%3A%22event%22%7D%5D%7D%2C%22trendsFilter%22%3A%7B%22display%22%3A%22ActionsBarValue%22%2C%22showValuesOnSeries%22%3Atrue%2C%22showLegend%22%3Afalse%7D%7D%7D)\n",
       "note": "Counts are the sum of GitHub's daily unique cloners for Tue 8 Dec to Sun 13 Dec (last Sprint recounted Tue 1 Dec to Sun 6 Dec, same numbers as published), so a person who cloned on two days counts twice.",
       "_template": "metrics"
     },
